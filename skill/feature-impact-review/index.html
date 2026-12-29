@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Post-Launch Feature Impact Review: free agent skill | Product Management Skills</title>
+<meta name="description" content="Reviews whether a shipped feature did what it was meant to, weeks after release: compares the success line set before launch with discovery, repeat use, the...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/product-management-skills/skill/feature-impact-review/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Product Management Skills">
+<meta property="og:title" content="Post-Launch Feature Impact Review: free agent skill | Product Management Skills">
+<meta property="og:description" content="Reviews whether a shipped feature did what it was meant to, weeks after release: compares the success line set before launch with discovery, repeat use, the primary metric, guardrails and feedback,...">
+<meta property="og:url" content="https://asimcreative.github.io/product-management-skills/skill/feature-impact-review/">
+<meta property="og:image" content="https://asimcreative.github.io/product-management-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Product Management Skills: 16 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/product-management-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232d3a6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/product-management-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Post-Launch Feature Impact Review","name":"Post-Launch Feature Impact Review","description":"Reviews whether a shipped feature did what it was meant to, weeks after release: compares the success line set before launch with discovery, repeat use, the primary metric, guardrails and feedback, separates the feature's effect from seasonality, novelty and selection bias, and ends in a keep, improve, narrow or remove call. Use when someone asks \"did this feature work\", wants a post-launch review, feature retrospective or feature adoption analysis, asks \"should we keep this feature\", or a release has been live long enough to judge.","url":"https://asimcreative.github.io/product-management-skills/skill/feature-impact-review/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"feature impact review, product-management, product-manager, product-discovery, user-research, user-interviews","isPartOf":{"@type":"CreativeWork","name":"Product Management Skills","url":"https://asimcreative.github.io/product-management-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/product-management-skills/skill/feature-impact-review/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Product Management Skills","item":"https://asimcreative.github.io/product-management-skills/"},{"@type":"ListItem","position":2,"name":"Post-Launch Feature Impact Review","item":"https://asimcreative.github.io/product-management-skills/skill/feature-impact-review/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Product Management Skills</a> / Post-Launch Feature Impact Review</nav>
+<h1>Post-Launch Feature Impact Review</h1>
+<p>Reviews whether a shipped feature did what it was meant to, weeks after release: compares the success line set before launch with discovery, repeat use, the primary metric, guardrails and feedback, separates the feature's effect from seasonality, novelty and selection bias, and ends in a keep, improve, narrow or remove call. Use when someone asks &quot;did this feature work&quot;, wants a post-launch review, feature retrospective or feature adoption analysis, asks &quot;should we keep this feature&quot;, or a release has been live long enough to judge.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/product-management-skills/blob/main/skills/feature-impact-review/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Shipping is not the finish line. Many features are launched, announced and never checked again, so the team cannot tell its wins from its noise, and unused features pile up and slow everything down. This skill runs an honest review of one feature after it has been live long enough, and ends with a decision rather than a report.</p>
+<h2 id="gather-what-was-promised">Gather what was promised</h2>
+<p>Ask the user for:</p>
+<ul><li>The spec or brief, and in particular the goal, the primary metric and the guardrails set before launch. If none were set, say so. The review then becomes a description of what happened, and the user should agree a success line now before looking at data, to avoid fitting the bar to the result.</li><li>The launch date and rollout: everyone at once, staged, behind a flag, or as an experiment with a control group.</li><li>Other changes around the same time: pricing, marketing campaigns, seasonal patterns, outages, other releases in the same area.</li><li>Data access: analytics, database queries, support tags, survey results.</li></ul>
+<p>Wait until enough time has passed for usage to settle. For a daily-use feature, a few weeks may do. For a monthly task, you may need two or three cycles. Agree the window with the user.</p>
+<h2 id="look-at-it-in-four-layers">Look at it in four layers</h2>
+<p><strong>1. Discovery.</strong> Of the users who could use the feature, how many saw it or tried it once? Low discovery points to placement or communication, not to the feature's value.</p>
+<p><strong>2. Adoption.</strong> Of those who tried it, how many used it again in the following period? Repeat use is the real signal; one-off clicks often come from curiosity.</p>
+<p><strong>3. Outcome.</strong> Did the primary metric move for users of the feature compared with similar users who did not use it, or compared with the control group if there was one?</p>
+<p><strong>4. Side effects.</strong> Did guardrails hold: support tickets, performance, errors, complaints, cancellation reasons?</p>
+<pre><code class="language-text">Eligible users in window:        &lt;n&gt;
+Tried at least once:             &lt;n&gt;  (&lt;%&gt; of eligible)
+Used again within &lt;period&gt;:      &lt;n&gt;  (&lt;%&gt; of those who tried)
+Primary metric, users vs non:    &lt;value&gt; vs &lt;value&gt;
+Guardrails:                      &lt;each, with before and after&gt;
+Feedback themes:                 &lt;from tickets, surveys, interviews, with counts&gt;</code></pre>
+<h2 id="be-careful-about-cause">Be careful about cause</h2>
+<p>Comparing users who adopted a feature with those who did not is easy and misleading. Keen users try new things and also do better on most metrics anyway. Ways to get closer to the truth:</p>
+<ul><li>If there was a controlled experiment, use its result and read it with the person who set it up.</li><li>Compare the same users before and after they adopted it, and check whether non-adopters changed over the same period.</li><li>Compare cohorts that signed up just before and just after launch.</li><li>Check the timeline for other changes listed earlier, and for the same weeks in past years if the business is seasonal.</li><li>Watch for the novelty effect: usage often spikes in the first days because the feature is new and announced. Judge on the weeks after that spike settles.</li><li>If the feature was built because a metric had dipped, some recovery may have happened anyway as the metric drifted back to normal. Compare with the metric's usual range before the dip.</li></ul>
+<p>State clearly how strong the evidence is. &quot;Adopters do better, but we cannot separate the feature from the fact that keen users adopt it&quot; is an honest finding. A strong causal claim from correlation alone is not.</p>
+<h2 id="add-the-qualitative-side">Add the qualitative side</h2>
+<p>Numbers say what happened; people say why. Pull a small sample of support tickets and feedback mentioning the feature. If adoption is low, five short calls with eligible users who did not use it often explain more than any dashboard (the user-interview-script skill can help). Ask about the last time they did the task the feature was meant to help with.</p>
+<h2 id="make-the-call">Make the call</h2>
+<p>End with one of these, and the reasons:</p>
+<div class="table"><table><thead><tr><th>Call</th><th>When</th></tr></thead><tbody><tr><td>Keep as is</td><td>Met the success line, guardrails held</td></tr><tr><td>Improve discovery</td><td>Users who find it keep using it, but few find it</td></tr><tr><td>Improve the feature</td><td>People try it and drop off; feedback names fixable problems</td></tr><tr><td>Narrow it</td><td>Works well for one segment only; focus there</td></tr><tr><td>Remove</td><td>Missed the line, low repeat use, ongoing cost to maintain or support</td></tr></tbody></table></div>
+<p>Removing a feature affects people who rely on it, however few. If the call is to remove it, plan the notice, any data export, and a timeline with the user, and remember any contractual promises. The agent proposes; the user and their team decide.</p>
+<h2 id="report">Report</h2>
+<p>One page: what was promised, what happened in each layer, how confident the team can be about cause, what users said, the call and the next step with an owner. Share what was learned even when the feature failed; that is where most of the value is. The agent drafts the report and any queries, runs queries only with the user's permission, and does not change flags, hide features or contact users without approval.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/product-management-skills --skill feature-impact-review</code></pre><p>Or copy the <code>skills/feature-impact-review</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#gather-what-was-promised">Gather what was promised</a></li><li><a href="#look-at-it-in-four-layers">Look at it in four layers</a></li><li><a href="#be-careful-about-cause">Be careful about cause</a></li><li><a href="#add-the-qualitative-side">Add the qualitative side</a></li><li><a href="#make-the-call">Make the call</a></li><li><a href="#report">Report</a></li></ul></div>
+<div class="box"><h2>More Product Management Skills</h2><ul><li><a href="../assumption-test-plan/">Assumption Test Plan: Validate a Product Idea Before Building</a></li><li><a href="../competitor-feature-teardown/">Competitor Feature Analysis and Teardown</a></li><li><a href="../feature-request-triage/">Feature Request Triage and Customer Feedback Log</a></li><li><a href="../interview-synthesis/">User Interview Synthesis: From Notes to Findings</a></li><li><a href="../opportunity-solution-tree/">Opportunity Solution Tree for Product Discovery</a></li><li><a href="../outcome-roadmap-builder/">Outcome-Based Product Roadmap (Now, Next, Later)</a></li><li><a href="../prioritisation-scoring/">Feature Prioritization with RICE, ICE and Cost of Delay</a></li><li><a href="../problem-statement-writer/">Problem Statement Writer for Product Teams</a></li><li><a href="../product-decision-record/">Product Decision Record and Options Memo</a></li><li><a href="../product-metrics-definition/">Product Metrics, North Star and KPI Definitions</a></li><li><a href="../product-requirements-doc/">Product Requirements Document (PRD) Writer</a></li><li><a href="../product-stakeholder-update/">Product Status Update for Stakeholders and Leadership</a></li><li><a href="../release-notes-writer/">Release Notes and Changelog Writer</a></li><li><a href="../user-interview-script/">User Interview Script and Discovery Interview Guide</a></li><li><a href="../user-story-splitting/">User Story Splitting and Acceptance Criteria</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

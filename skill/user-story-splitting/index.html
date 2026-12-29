@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User Story Splitting and Acceptance Criteria: free agent skill | Product Management Skills</title>
+<meta name="description" content="Breaks a large feature or epic into thin user stories that each deliver something usable end to end, using proven splitting patterns, and writes clear...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/product-management-skills/skill/user-story-splitting/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Product Management Skills">
+<meta property="og:title" content="User Story Splitting and Acceptance Criteria: free agent skill | Product Management Skills">
+<meta property="og:description" content="Breaks a large feature or epic into thin user stories that each deliver something usable end to end, using proven splitting patterns, and writes clear acceptance criteria for each in Given, When,...">
+<meta property="og:url" content="https://asimcreative.github.io/product-management-skills/skill/user-story-splitting/">
+<meta property="og:image" content="https://asimcreative.github.io/product-management-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Product Management Skills: 16 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/product-management-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232d3a6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/product-management-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"User Story Splitting and Acceptance Criteria","name":"User Story Splitting and Acceptance Criteria","description":"Breaks a large feature or epic into thin user stories that each deliver something usable end to end, using proven splitting patterns, and writes clear acceptance criteria for each in Given, When, Then form, including the unhappy paths. Use when someone says \"split this epic\", \"write user stories\", \"user story examples\", \"acceptance criteria\", \"this story is too big\", \"break down the feature for sprint planning\", or a ticket cannot be finished in a few days.","url":"https://asimcreative.github.io/product-management-skills/skill/user-story-splitting/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"user story splitting, product-management, product-manager, product-discovery, user-research, user-interviews","isPartOf":{"@type":"CreativeWork","name":"Product Management Skills","url":"https://asimcreative.github.io/product-management-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/product-management-skills/skill/user-story-splitting/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Product Management Skills","item":"https://asimcreative.github.io/product-management-skills/"},{"@type":"ListItem","position":2,"name":"User Story Splitting and Acceptance Criteria","item":"https://asimcreative.github.io/product-management-skills/skill/user-story-splitting/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Product Management Skills</a> / User Story Splitting and Acceptance Criteria</nav>
+<h1>User Story Splitting and Acceptance Criteria</h1>
+<p>Breaks a large feature or epic into thin user stories that each deliver something usable end to end, using proven splitting patterns, and writes clear acceptance criteria for each in Given, When, Then form, including the unhappy paths. Use when someone says &quot;split this epic&quot;, &quot;write user stories&quot;, &quot;user story examples&quot;, &quot;acceptance criteria&quot;, &quot;this story is too big&quot;, &quot;break down the feature for sprint planning&quot;, or a ticket cannot be finished in a few days.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/product-management-skills/blob/main/skills/user-story-splitting/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>A story that takes three weeks hides its risk until the end. Thin stories expose it early: each one can be built, tested and shown to a user within days. The trick is to split by slices of user value, not by technical layer. &quot;Build the database tables&quot; is a task; nobody can use it.</p>
+<h2 id="understand-the-whole-before-cutting">Understand the whole before cutting</h2>
+<p>Ask the user for the epic or spec, and find out:</p>
+<ul><li>Who the user is and what they are trying to finish.</li><li>The full flow, start to end, as the user would walk it.</li><li>What the team considers the smallest version a real user could use, even if rough.</li><li>How the team estimates and what &quot;small enough&quot; means for them (for many teams, a story fits in a few days of work).</li><li>Any deadline or dependency that forces an order.</li></ul>
+<h2 id="story-format">Story format</h2>
+<pre><code class="language-text">As a &lt;specific role&gt;
+I want to &lt;do something&gt;
+so that &lt;the outcome they care about&gt;.</code></pre>
+<p>The &quot;so that&quot; line is the part most often left vague. If it says &quot;so that I can use the feature&quot;, rewrite it. It should name a reason a person would recognise.</p>
+<p>A good story is independent enough to ship alone, small enough to finish within the team's normal cycle, and testable by someone outside the team. Many teams check this with INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable. Of the six, Valuable is the one technical splits fail.</p>
+<h2 id="ways-to-split">Ways to split</h2>
+<p>Try these in order. Usually one or two will fit.</p>
+<ol><li><strong>Workflow steps.</strong> Split a flow into its steps and ship the simplest path through all of them first. Invoice creation: create a draft, add lines, send. The first story might send a one-line invoice with no styling.</li><li><strong>Happy path first, variations later.</strong> Ship the main case, then add the exceptions as their own stories.</li><li><strong>Business rule variations.</strong> One story per rule: flat discount first, percentage discount next, tiered discount later.</li><li><strong>Data variations.</strong> One input type now, others later: CSV import first, spreadsheet files next.</li><li><strong>Simple then complex interface.</strong> A plain form now, drag and drop later.</li><li><strong>Defer performance.</strong> Make it work for normal sizes; a later story makes it fast for very large ones. Say in the first story what size it supports.</li><li><strong>Operations.</strong> Create and view first; edit, then delete, then bulk actions.</li><li><strong>Spike.</strong> When nobody knows how to do something, a time-limited research task answers the question, and the stories come after it.</li></ol>
+<p>Avoid splitting into front end, back end and testing. Each piece looks finished and nothing works.</p>
+<h2 id="worked-split">Worked split</h2>
+<p>Epic (hypothetical): &quot;Team members can request time off and managers approve it.&quot;</p>
+<pre><code class="language-text">S1 Employee requests a full day off; manager sees it in a list and approves. (no email, no calendar)
+S2 Manager can decline with a reason; employee sees the status.
+S3 Employee gets an email when the request is approved or declined.
+S4 Half-day requests.
+S5 Request shows remaining allowance; warn if it would go below zero.
+S6 Approved time off appears on the team calendar.
+S7 Manager approves several requests at once.</code></pre>
+<p>S1 alone is usable by a small team, and it tests the core assumption: that people will request time off in the tool instead of by message.</p>
+<h2 id="acceptance-criteria">Acceptance criteria</h2>
+<p>Write criteria for each story as concrete examples. They tell the developer when to stop and tell the tester what to check.</p>
+<pre><code class="language-text">Story S2: Manager can decline with a reason
+
+Given a pending request from Sam
+When the manager chooses Decline and enters &quot;Team offsite that week&quot;
+Then the request status is Declined
+And Sam sees the status and the reason on the request
+
+Given a pending request
+When the manager chooses Decline and leaves the reason empty
+Then the request is not declined
+And the manager sees &quot;Please add a reason&quot;
+
+Given a request that is already approved
+When the manager opens it
+Then the Decline option is not shown</code></pre>
+<p>Checks for the criteria:</p>
+<ul><li>Each one is pass or fail. &quot;Works well&quot; or &quot;looks nice&quot; cannot be tested.</li><li>At least one unhappy path per story: empty input, no permission, wrong state, failure of an outside service.</li><li>No implementation detail unless it is a real constraint.</li><li>Three to seven criteria per story is typical. Many more suggests the story should be split again.</li></ul>
+<h2 id="final-pass">Final pass</h2>
+<p>Line the stories up in the order they would ship and check that after each one the product still works and is a little more useful. Mark which stories make up the first release. Hand the list to the user to review with their team; the agent does not create, edit or move tickets in a tracker unless the user asks it to and approves the changes.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/product-management-skills --skill user-story-splitting</code></pre><p>Or copy the <code>skills/user-story-splitting</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#understand-the-whole-before-cutting">Understand the whole before cutting</a></li><li><a href="#story-format">Story format</a></li><li><a href="#ways-to-split">Ways to split</a></li><li><a href="#worked-split">Worked split</a></li><li><a href="#acceptance-criteria">Acceptance criteria</a></li><li><a href="#final-pass">Final pass</a></li></ul></div>
+<div class="box"><h2>More Product Management Skills</h2><ul><li><a href="../assumption-test-plan/">Assumption Test Plan: Validate a Product Idea Before Building</a></li><li><a href="../competitor-feature-teardown/">Competitor Feature Analysis and Teardown</a></li><li><a href="../feature-impact-review/">Post-Launch Feature Impact Review</a></li><li><a href="../feature-request-triage/">Feature Request Triage and Customer Feedback Log</a></li><li><a href="../interview-synthesis/">User Interview Synthesis: From Notes to Findings</a></li><li><a href="../opportunity-solution-tree/">Opportunity Solution Tree for Product Discovery</a></li><li><a href="../outcome-roadmap-builder/">Outcome-Based Product Roadmap (Now, Next, Later)</a></li><li><a href="../prioritisation-scoring/">Feature Prioritization with RICE, ICE and Cost of Delay</a></li><li><a href="../problem-statement-writer/">Problem Statement Writer for Product Teams</a></li><li><a href="../product-decision-record/">Product Decision Record and Options Memo</a></li><li><a href="../product-metrics-definition/">Product Metrics, North Star and KPI Definitions</a></li><li><a href="../product-requirements-doc/">Product Requirements Document (PRD) Writer</a></li><li><a href="../product-stakeholder-update/">Product Status Update for Stakeholders and Leadership</a></li><li><a href="../release-notes-writer/">Release Notes and Changelog Writer</a></li><li><a href="../user-interview-script/">User Interview Script and Discovery Interview Guide</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "product-management-skills",
+  "description": "Product managers who write PRDs and user stories, run user interviews, prioritize with RICE and build roadmaps. 16 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "product-management-skills",
+      "source": "./",
+      "description": "Product managers who write PRDs and user stories, run user interviews, prioritize with RICE and build roadmaps. 16 skills.",
+      "category": "productivity"
+    }
+  ]
+}

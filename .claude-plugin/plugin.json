@@ -1,0 +1,21 @@
+{
+  "name": "product-management-skills",
+  "description": "Product managers who write PRDs and user stories, run user interviews, prioritize with RICE and build roadmaps. 16 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/product-management-skills/",
+  "repository": "https://github.com/asimcreative/product-management-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "product-management",
+    "product-manager",
+    "product-discovery"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "name": "product-management-skills",
+  "title": "Product Management Skills",
+  "headline": "product managers who write PRDs and user stories, run user interviews, prioritize with RICE and build roadmaps",
+  "description": "Product management agent skills: PRD, roadmap, RICE, user stories",
+  "intro": "Product Management Skills is a free, open-source collection of 16 agent skills for product managers: write a problem statement or PRD, plan and synthesize user interviews, test assumptions, split epics into user stories with acceptance criteria, prioritize a backlog with RICE or cost of delay, build a Now, Next, Later roadmap, define product metrics and write release notes. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one product task. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For product managers, founders doing product work, designers and engineers who own a product area, and anyone new to the role who wants a reliable method. You get skills that turn a feature request into a real problem, plan interviews that ask about past behaviour, keep evidence attached to every finding, write specs with testable requirements, split epics into thin stories, rank work with visible inputs, and review shipped features honestly. The agent drafts and checks; it never contacts customers, publishes notes or changes your tools without your approval.",
+  "accent": "#2d3a6e",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "product-management",
+    "product-manager",
+    "product-discovery",
+    "user-research",
+    "user-interviews",
+    "prd",
+    "user-stories",
+    "acceptance-criteria",
+    "agile",
+    "prioritization",
+    "rice-score",
+    "product-roadmap",
+    "product-metrics",
+    "release-notes",
+    "opportunity-solution-tree"
+  ],
+  "tryFirst": [
+    {
+      "problem": "Sales says we need a feature. How do I find out what problem it actually solves?",
+      "skill": "problem-statement-writer"
+    },
+    {
+      "problem": "I'm talking to customers next week and I don't know what to ask them.",
+      "skill": "user-interview-script"
+    },
+    {
+      "problem": "I have eight sets of interview notes and no idea what they add up to.",
+      "skill": "interview-synthesis"
+    },
+    {
+      "problem": "Engineering wants a spec by Friday and I only have a rough idea.",
+      "skill": "product-requirements-doc"
+    },
+    {
+      "problem": "Everything in the backlog looks important. What do we build next?",
+      "skill": "prioritisation-scoring"
+    },
+    {
+      "problem": "This epic is huge and nobody can estimate it.",
+      "skill": "user-story-splitting"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What should a PRD include?",
+      "a": "A PRD (product requirements document) states the problem and its evidence, goals and non-goals, the users and their scenarios, numbered testable requirements ranked by need, edge cases, success metrics, risks, rollout and open questions. Write the problem statement first; a PRD built on a problem nobody agreed gets rewritten in review."
+    },
+    {
+      "q": "How do you calculate a RICE score?",
+      "a": "RICE score = (reach x impact x confidence) / effort. Reach is how many people or accounts the item affects in a set period, impact uses a small fixed scale agreed by the team, confidence is a percentage entered as a decimal, and effort is total team time such as person-months."
+    },
+    {
+      "q": "How many user interviews are enough?",
+      "a": "There is no fixed number. Many teams start with about five to eight interviews per user segment and stop when new calls stop revealing new patterns; if each call still surprises you, keep going."
+    },
+    {
+      "q": "What is an opportunity solution tree?",
+      "a": "It is a diagram, popularised by product coach Teresa Torres, that links one product outcome to the customer needs (opportunities) that could move it, several solutions for a chosen need, and the assumptions each solution depends on. It helps teams compare options instead of committing to the first idea."
+    },
+    {
+      "q": "How do you write acceptance criteria for a user story?",
+      "a": "Write each criterion as a concrete pass or fail example, often in Given, When, Then form, and include at least one unhappy path such as empty input, missing permission or a failed outside service. If a story needs many more than about seven criteria, split the story."
+    },
+    {
+      "q": "Should a product roadmap have dates?",
+      "a": "Near-term planned work can carry dates, and real commitments such as contracts or regulations must. Further out, many teams show problems and outcomes in Now, Next and Later horizons instead, because certainty falls off with time."
+    }
+  ]
+}

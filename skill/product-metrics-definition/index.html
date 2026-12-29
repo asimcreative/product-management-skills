@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Metrics, North Star and KPI Definitions: free agent skill | Product Management Skills</title>
+<meta name="description" content="Defines the metrics for a product or feature: one primary or north star metric tied to user value, the input metrics a team can move, guardrails and...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/product-management-skills/skill/product-metrics-definition/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Product Management Skills">
+<meta property="og:title" content="Product Metrics, North Star and KPI Definitions: free agent skill | Product Management Skills">
+<meta property="og:description" content="Defines the metrics for a product or feature: one primary or north star metric tied to user value, the input metrics a team can move, guardrails and counter-metrics that catch harm, exact definitions...">
+<meta property="og:url" content="https://asimcreative.github.io/product-management-skills/skill/product-metrics-definition/">
+<meta property="og:image" content="https://asimcreative.github.io/product-management-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Product Management Skills: 16 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/product-management-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232d3a6e'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/product-management-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Product Metrics, North Star and KPI Definitions","name":"Product Metrics, North Star and KPI Definitions","description":"Defines the metrics for a product or feature: one primary or north star metric tied to user value, the input metrics a team can move, guardrails and counter-metrics that catch harm, exact definitions with numerator, denominator and time window, a baseline, and the tracking events needed. Use when someone asks \"what should we measure\", \"north star metric\", \"success metrics for this feature\", \"define KPIs\", \"activation metric\", \"tracking plan\", or a spec has a metrics section to fill in.","url":"https://asimcreative.github.io/product-management-skills/skill/product-metrics-definition/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"product metrics definition, product-management, product-manager, product-discovery, user-research, user-interviews","isPartOf":{"@type":"CreativeWork","name":"Product Management Skills","url":"https://asimcreative.github.io/product-management-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/product-management-skills/skill/product-metrics-definition/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Product Management Skills","item":"https://asimcreative.github.io/product-management-skills/"},{"@type":"ListItem","position":2,"name":"Product Metrics, North Star and KPI Definitions","item":"https://asimcreative.github.io/product-management-skills/skill/product-metrics-definition/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Product Management Skills</a> / Product Metrics, North Star and KPI Definitions</nav>
+<h1>Product Metrics, North Star and KPI Definitions</h1>
+<p>Defines the metrics for a product or feature: one primary or north star metric tied to user value, the input metrics a team can move, guardrails and counter-metrics that catch harm, exact definitions with numerator, denominator and time window, a baseline, and the tracking events needed. Use when someone asks &quot;what should we measure&quot;, &quot;north star metric&quot;, &quot;success metrics for this feature&quot;, &quot;define KPIs&quot;, &quot;activation metric&quot;, &quot;tracking plan&quot;, or a spec has a metrics section to fill in.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/product-management-skills/blob/main/skills/product-metrics-definition/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 16 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>A metric without an exact definition becomes three different numbers in three different meetings. A metric that the team cannot influence becomes a source of anxiety, not action. This skill picks a small set of measures that reflect real value to users, writes them down precisely, and checks they can actually be collected.</p>
+<h2 id="what-to-ask-first">What to ask first</h2>
+<ul><li>What is being measured: the whole product, one area, or one feature?</li><li>What does a user get from it when it works? Describe the moment of value in one sentence (&quot;a manager sees who is on shift without calling anyone&quot;).</li><li>What decisions will these numbers drive? A metric nobody will act on is not worth tracking.</li><li>What data exists today: product analytics, database tables, billing, support tool? Who owns them?</li><li>Are there privacy or consent limits on tracking for these users? Rules differ by country and by platform; tell the user to check before adding new tracking.</li></ul>
+<h2 id="build-the-set-in-layers">Build the set in layers</h2>
+<p><strong>Primary metric.</strong> One number that rises when users get more of the value described above. It should count behaviour, not visits. For a scheduling product, &quot;weekly active teams that published a schedule&quot; says more than &quot;weekly logins&quot;. For a feature, it might be &quot;share of eligible accounts that used the feature at least twice in 28 days&quot;.</p>
+<p><strong>Input metrics.</strong> Two to four measures that drive the primary one and that a team can change within weeks: activation rate, how often the core action happens, time to first value, share of invited users who join.</p>
+<p><strong>Guardrails.</strong> Measures that must not get worse while you push the primary metric: support tickets per active account, page load time, error rate, unsubscribe rate, refund rate. Name a threshold that would trigger a review.</p>
+<p><strong>Counter-metric.</strong> For any metric that can be pushed up in a harmful way, add one that would reveal it. More notifications sent should come with notification opt-outs.</p>
+<h2 id="write-every-definition-exactly">Write every definition exactly</h2>
+<pre><code class="language-text">Name: Weekly active teams (WAT)
+Question it answers: How many teams get value from the product each week?
+Definition: Count of distinct team IDs where at least one member published or edited a schedule
+Numerator / denominator: n/a (count)
+Time window: from Monday 00:00 up to, but not including, the next Monday 00:00, in UTC
+Excludes: internal, test and demo accounts (list how each is identified)
+Source: events table, event &quot;schedule_published&quot; or &quot;schedule_edited&quot;
+Owner: &lt;name&gt;
+Baseline: &lt;median and range over the last 8 full weeks, pulled on date&gt;
+Known limits: Teams that only view schedules are not counted</code></pre>
+<p>The parts people skip are the ones that cause fights later: time zone, what counts as active, which accounts are excluded, and whether a rate uses users or accounts as its base.</p>
+<h2 id="rates-and-ratios-decide-the-base">Rates and ratios: decide the base</h2>
+<p>For any rate, write the numerator and the denominator in full. &quot;Activation rate&quot; might mean:</p>
+<ul><li>New accounts that completed setup within 7 days, divided by all new accounts created in that week, or</li><li>New users who did the core action once, divided by new users who signed up.</li></ul>
+<p>These give very different numbers. Pick one, name it carefully, and use cohorts (group by sign-up week) so that a big sign-up week does not distort the rate.</p>
+<h2 id="getting-a-baseline-and-target">Getting a baseline and target</h2>
+<p>Pull at least several weeks of history before setting a target, so you can see normal week-to-week movement. A change smaller than the usual swing is not a result. Leave out the current, unfinished week; a partial week always looks like a drop. If no history exists, the first goal is to collect it; say that instead of inventing a starting point.</p>
+<p>Targets come from the user and their leadership. The agent can show what past movement looked like and what different targets would require, but should not pick the number.</p>
+<h2 id="tracking-plan">Tracking plan</h2>
+<p>List each event the metrics need, so engineers can check what exists and what to add:</p>
+<div class="table"><table><thead><tr><th>Event</th><th>Fired when</th><th>Properties</th><th>Exists?</th></tr></thead><tbody><tr><td>schedule_published</td><td>User clicks Publish and save succeeds</td><td>team_id, user_id, shift_count</td><td>yes</td></tr><tr><td>invite_accepted</td><td>Invited user finishes sign-up</td><td>team_id, inviter_id</td><td>no</td></tr></tbody></table></div>
+<p>Fire events on success, not on click, unless you want to measure attempts. Use stable IDs, not names or emails, and collect no personal data the metric does not need.</p>
+<h2 id="pitfalls">Pitfalls</h2>
+<ul><li><strong>Vanity counts:</strong> total sign-ups or page views only go up and say little about value.</li><li><strong>Too many metrics:</strong> past about five for a team, none of them gets attention.</li><li><strong>Lagging only:</strong> revenue and churn move slowly. Pair them with inputs that move within weeks.</li><li><strong>Averages hiding the story:</strong> a few heavy users can lift an average. Look at medians and distributions too.</li><li><strong>Changing the definition quietly:</strong> if a definition changes, record the date and note the break on every chart.</li></ul>
+<h2 id="deliver">Deliver</h2>
+<p>Give the user the metric set, each definition card, the baseline query or source to pull, and the tracking plan table. The agent may draft queries, but it runs them against company data only with the user's permission and changes no tracking code or dashboards without approval.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/product-management-skills --skill product-metrics-definition</code></pre><p>Or copy the <code>skills/product-metrics-definition</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#what-to-ask-first">What to ask first</a></li><li><a href="#build-the-set-in-layers">Build the set in layers</a></li><li><a href="#write-every-definition-exactly">Write every definition exactly</a></li><li><a href="#rates-and-ratios-decide-the-base">Rates and ratios: decide the base</a></li><li><a href="#getting-a-baseline-and-target">Getting a baseline and target</a></li><li><a href="#tracking-plan">Tracking plan</a></li><li><a href="#pitfalls">Pitfalls</a></li><li><a href="#deliver">Deliver</a></li></ul></div>
+<div class="box"><h2>More Product Management Skills</h2><ul><li><a href="../assumption-test-plan/">Assumption Test Plan: Validate a Product Idea Before Building</a></li><li><a href="../competitor-feature-teardown/">Competitor Feature Analysis and Teardown</a></li><li><a href="../feature-impact-review/">Post-Launch Feature Impact Review</a></li><li><a href="../feature-request-triage/">Feature Request Triage and Customer Feedback Log</a></li><li><a href="../interview-synthesis/">User Interview Synthesis: From Notes to Findings</a></li><li><a href="../opportunity-solution-tree/">Opportunity Solution Tree for Product Discovery</a></li><li><a href="../outcome-roadmap-builder/">Outcome-Based Product Roadmap (Now, Next, Later)</a></li><li><a href="../prioritisation-scoring/">Feature Prioritization with RICE, ICE and Cost of Delay</a></li><li><a href="../problem-statement-writer/">Problem Statement Writer for Product Teams</a></li><li><a href="../product-decision-record/">Product Decision Record and Options Memo</a></li><li><a href="../product-requirements-doc/">Product Requirements Document (PRD) Writer</a></li><li><a href="../product-stakeholder-update/">Product Status Update for Stakeholders and Leadership</a></li><li><a href="../release-notes-writer/">Release Notes and Changelog Writer</a></li><li><a href="../user-interview-script/">User Interview Script and Discovery Interview Guide</a></li><li><a href="../user-story-splitting/">User Story Splitting and Acceptance Criteria</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
